@@ -1,1 +1,1 @@
-Welcome to the Oliver Mustoe's NET 150 Tech Journal wiki!
+Welcome to the Oliver Mustoe's Tech Journal wiki!
