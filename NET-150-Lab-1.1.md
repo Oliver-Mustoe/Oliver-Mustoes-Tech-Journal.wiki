@@ -9,6 +9,9 @@ In this Lab we tested simple network connectivity with command-line tools tracer
 To open command prompt simply: Click the Windows key (usually located in the bottom right) > type "Command Prompt" > then click on the Command Prompt icon
 # Sources
 https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig
+
 https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/ping#:~:text=ping%20is%20the%20primary%20TCP,IP%20address%20of%20the%20computer.
+
 https://kb.netgear.com/989/Testing-network-connectivity-with-ping
+
 https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup
