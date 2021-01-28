@@ -5,3 +5,5 @@ In this Lab we tested simple network connectivity with command-line tools tracer
 - ping
 - tracert
 - nslookup
+# Sources
+https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig
