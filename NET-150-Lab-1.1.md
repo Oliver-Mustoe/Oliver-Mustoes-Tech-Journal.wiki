@@ -5,6 +5,7 @@ In this Lab we tested simple network connectivity with command-line tools tracer
 - ping - A tool that tests connectivity on an IP network, it also measures the latency between 2 computers. Essentially showing the connectivity/delay between 2 computers. To use type "ping" followed by a IP address or hostname (EX. www.google.com) into command prompt.
 - tracert - A tool that shows the path that an IP packet takes to get to its destination. To use type "tracert" followed by a IP address or hostname (EX. www.google.com) into the command prompt.
 - nslookup - Shows information that could be used in diagnosing a Domain Name System (DNS) infrastructure. To use type and run "nslookup", then a hostname (EX. www.google.com) into the command prompt.
+# Lab Questions
 ## How to open Command Prompt
 To open command prompt simply: Click the Windows key (usually located in the bottom right) > type "Command Prompt" > then click on the Command Prompt icon
 # Sources
