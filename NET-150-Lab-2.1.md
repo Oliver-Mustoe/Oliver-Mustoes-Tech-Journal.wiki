@@ -1,7 +1,7 @@
 # Summary
 In this lab we learned how to deploy/cable network devices in Packet Tracer
 # Commands
-CTRL + Left click - Copies the item you currently have selected in packet tracer
+- CTRL + Left click - Copies the item you currently have selected in packet tracer
 # Lab Questions
 ## How do you deploy workstations and switches in Packet Tracer?
 To deploy them simply navigate the the Device-Type Selection Box (Lower left) and select the appropriate category/sub-category
