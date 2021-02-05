@@ -6,7 +6,7 @@ In this lab we used Wireshark to observe traffic in a simple LAN.
 
 # Lab Questions
 ## How did you find the Ethernet interface to use for Wireshark?
-When entering "ipconfig /all" into Command Prompt, there is only 1 Ethernet interface that has a default gateway. Because of this I knew this was the correct Ethernet interface to inspect with Wireshark.
+When entering "ipconfig /all" into Command Prompt, there is only 1 Ethernet interface that has a default gateway. Because of this I knew this was the correct Ethernet interface to inspect with Wireshark. It also had the most activity in Wireshark.
 ## Did you use any filters to find your ping packets?
 To find my ping packets I used the icmp filter.
 ## Where did you find the MAC addresses within the network packets?
