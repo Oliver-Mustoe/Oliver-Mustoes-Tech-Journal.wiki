@@ -10,4 +10,4 @@ When entering "ipconfig /all" into Command Prompt, there is only 1 Ethernet inte
 ## Did you use any filters to find your ping packets?
 To find my ping packets I used the icmp filter.
 ## Where did you find the MAC addresses within the network packets?
-In Wireshark, I clicked on a packet them on "Ethernet II" which gave me the source and destination MAC addresses. You could also look at the first 24 bytes as well.
+In Wireshark, I clicked on a packet then on "Ethernet II" which gave me the source and destination MAC addresses. You could also look at the first 24 bytes as well.
