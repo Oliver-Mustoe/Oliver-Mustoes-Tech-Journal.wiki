@@ -3,6 +3,7 @@ In this lab we observed Address Resolution Protocol operations and drawed conclu
 # Commands
 - arp - When entered into the filter bar in Wireshark, filters so you just see ARP packets.
 
+#Lab Questions
 ## How to open an Admin Command Prompt
 To open a admin control prompt: Right click on Command Prompt>"Open as Administrator">Then a window will open with command prompt as administrator.
 ## How to clear the ARP cache
