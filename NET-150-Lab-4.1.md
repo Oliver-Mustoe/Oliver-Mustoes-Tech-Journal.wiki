@@ -13,5 +13,5 @@ To set the IP and subnet mask on different interfaces of a multilayer switch: Cl
 To enter simulation mode in Packet Tracer simply press the simulation button on the bottom right of the screen.
 ## How do you set which types of packets you want to see in Simulation Mode?
 To set which types of packets you want to see in Simulation Mode: Click "Show All/None" (Not required, but without it you would have to manually uncheck all the boxes except for one)>Click "Edit Filters">Then click the box for "ICMP" in the "IPv4" tab
-## Sources
+# Sources
 https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/ping#:~:text=ping%20is%20the%20primary%20TCP,IP%20address%20of%20the%20computer.
