@@ -1,5 +1,5 @@
 # Summary
-In this lab we practiced filling out subnet charts
+In this lab we practiced filling out subnet charts.
 # Commands
 NONE
 # Lab Questions
