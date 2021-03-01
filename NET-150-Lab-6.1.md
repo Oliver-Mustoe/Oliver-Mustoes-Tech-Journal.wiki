@@ -1,5 +1,5 @@
 # Summary
-In this lab we practiced making a simple subnet design
+In this lab we practiced making a simple subnet design.
 # Commands
 NONE
 # Lab Questions
