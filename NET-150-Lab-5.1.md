@@ -4,7 +4,7 @@ In this lab we practiced IP/Subnet mask exercises.
 NONE
 # Lab Questions
 ## How do you convert a single octet within an IP address to binary?
-To convert a single octet within an IP address to binary subtract 2^7-2^0 from your octet, but only if it is positive, then make those digits 1's while leaving the rest zero.
+To convert a single octet within an IP address to binary subtract 2^7-2^0 from your binary number, but only if the outcome is positive, then make those corresponding digits 1's while leaving the rest zero.
 
 For example to convert 164 to binary:
 
