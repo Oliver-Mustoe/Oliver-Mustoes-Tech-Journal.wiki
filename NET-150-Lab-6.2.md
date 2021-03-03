@@ -1,5 +1,5 @@
 # Summary
-In this lab we implemented the subnet design that was detailed in Lab 6-1
+In this lab we implemented the subnet design that was detailed in Lab 6-1.
 # Commands
 - ping - A tool that tests connectivity on an IP network, it also measures the latency between 2 computers. Essentially showing the connectivity/delay between 2 computers. To use type "ping" followed by a IP address or hostname (EX. www.google.com) into command prompt.
 # Troubleshooting
