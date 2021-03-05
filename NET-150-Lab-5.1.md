@@ -32,4 +32,4 @@ AND the binary form of the subnet mask and the binary form of the IP address.
 ### To find the host ID:
 Whatever bits are left from the network ID are the host ID.
 ## How do you create a subnet ID within an IP address?
-To create a subnet ID, take bits away from the host ID and add them to the network ID.
+To create a subnet ID, take the required bits you would need away from the host ID and add them to the network ID. These added bits will be the subnet ID.
