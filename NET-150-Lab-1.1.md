@@ -16,3 +16,5 @@ https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/
 https://kb.netgear.com/989/Testing-network-connectivity-with-ping
 
 https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup
+
+https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/tracert
