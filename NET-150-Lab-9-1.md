@@ -1,5 +1,5 @@
 # Summary
-
+In this lab we observed and reflected on the implications of internetworking when connecting multiple routers.
 # Commands
 
 # Lab Questions
