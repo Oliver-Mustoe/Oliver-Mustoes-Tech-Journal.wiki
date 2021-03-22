@@ -1,8 +1,15 @@
 # Summary
 In this lab we observed and reflected on the implications of internetworking when connecting multiple routers.
 # Commands
-
+- ip route - The command used to configure the static route, can have the prefix "show" to display the current state of the routing table.
 # Lab Questions
-
 ## How do you enter "config mode" from the command-line interface of a router?
+1. Enter "enable"
+2. Enter "config terminal"
 ## How do you enter a static route through the command-line interface (i.e., what command do you use, and what information does the command include?)
+Use the ip route command in the following format:
+
+ip route <**destination network**> <**subnet mask**> <**interface that packet will exit**>
+# Sources
+https://www.computernetworkingnotes.com/ccna-study-guide/ip-route-command-explained-with-examples.html
+https://www.cisco.com/E-Learning/bulk/public/tac/cim/cib/using_cisco_ios_software/cmdrefs/show_ip_route.htm
