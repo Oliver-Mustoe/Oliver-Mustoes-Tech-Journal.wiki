@@ -11,7 +11,7 @@ Use the ip route command in the following format:
 
 ip route <**destination network**> <**subnet mask**> <**interface that packet will exit (endpoint)**>
 
-NOTE: interface that packet will exit does not mean the interface that it will exit on its own router, its the interface that it will exit on the hop.
+NOTE: interface that packet will exit does not mean the interface that it will exit on its own router, its the interface that it will exit on the hop a.k.a the next router interface.
 # Sources
 https://www.computernetworkingnotes.com/ccna-study-guide/ip-route-command-explained-with-examples.html
 https://www.cisco.com/E-Learning/bulk/public/tac/cim/cib/using_cisco_ios_software/cmdrefs/show_ip_route.htm
