@@ -1,5 +1,5 @@
 # Summary
-In this lab we observed and reflected on the implications of internetworking when connecting multiple routers.
+In this lab we observed and reflected on the implications of internetworking when connecting multiple routers in packet tracer.
 # Commands
 - ip route - The command used to configure the static route, can have the prefix "show" (must not be in config mode a.k.a must not have have (config) next to the router name) to display the current state of the routing table.
 # Lab Questions
