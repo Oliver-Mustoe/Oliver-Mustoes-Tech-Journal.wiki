@@ -1,7 +1,7 @@
 # Summary
 In this lab we observed and reflected on the implications of internetworking when connecting multiple routers.
 # Commands
-- ip route - The command used to configure the static route, can have the prefix "show" to display the current state of the routing table.
+- ip route - The command used to configure the static route, can have the prefix "show" (must not be in config mode a.k.a must not have have (config) next to the router name) to display the current state of the routing table.
 # Lab Questions
 ## How do you enter "config mode" from the command-line interface of a router?
 1. Enter "enable"
