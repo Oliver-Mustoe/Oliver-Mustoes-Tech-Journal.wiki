@@ -1,4 +1,5 @@
 # Summary
 In this lab we used packet tracer to configure two routers and multiple subnets using static routes.
 # Commands
-- ip route
+- ip route - The command used to configure the static route, can have the prefix "show" (must not be in config mode a.k.a must not have have (config) next to the router name) to display the current state of the routing table.
+# Lab Questions
