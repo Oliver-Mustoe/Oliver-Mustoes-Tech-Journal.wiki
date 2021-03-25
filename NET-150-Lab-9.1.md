@@ -7,7 +7,7 @@ In this lab we observed and reflected on the implications of internetworking whe
 1. Enter "enable"
 2. Enter "config terminal"
 ## How do you enter a static route through the command-line interface (i.e., what command do you use, and what information does the command include?)
-Use the ip route command in the following format:
+You would use the "ip route" command in the following format:
 
 ip route <**Destination network**> <**Subnet mask**> <**Interface that packet will exit (endpoint)**>
 
