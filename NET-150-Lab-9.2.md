@@ -12,3 +12,4 @@ The steps a router goes through goes through to decide where to send the packet 
 Routers weren't working, simple case of enabling the interfaces for the fast Ethernet and serial.
 # Sources
 https://www.computernetworkingnotes.com/ccna-study-guide/ip-route-command-explained-with-examples.html
+https://docs.oracle.com/cd/E36784_01/html/E37474/ipplan-43.html
