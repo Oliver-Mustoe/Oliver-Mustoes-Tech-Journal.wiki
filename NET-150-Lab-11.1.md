@@ -1,7 +1,7 @@
 # Summary
 In this lab we demonstrated understanding of VLAN uses and limitations and simple configuration of routing between VLANs.
 # Commands
-- 
+- ping - A tool that tests connectivity on an IP network, it also measures the latency between 2 computers. Essentially showing the connectivity/delay between 2 computers. To use type "ping" followed by a IP address or hostname (EX. www.google.com) into command prompt.
 # Lab Questions
 ## How do you create a VLAN on a switch?
 You click on the switch you want to create the VLAN on>Click "Config">Click "VLAN Database">Then in the designated fields enter the VLAN's Number and Name>Click "Add"
