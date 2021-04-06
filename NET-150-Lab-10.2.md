@@ -1,8 +1,11 @@
 # Summary
 In this lab we configured two routers and multiple subnets using dynamic routing (RIP).
 # Commands
-- 
+- router rip - Enables RIP, places you in router config mode
+- version 2 - Must be in router config mode, specifies router to only send RIP version 2 packets
+- network - Must be in router config mode, associates that network with the RIP routing process, format used it "network <ip-address>"
 # Lab Questions
-
+## How do you view the routes in a router's routing table?
+You use the command "show ip route"
 # Sources
 https://www.netwrix.com/cisco_commands_cheat_sheet.html
