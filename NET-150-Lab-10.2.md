@@ -4,7 +4,7 @@ In this lab we configured two routers and multiple subnets using dynamic routing
 - router rip - Enables RIP, places you in router config mode
 - version 2 - Must be in router config mode, specifies router to only send RIP version 2 packets
 - network - Must be in router config mode, associates that network with the RIP routing process, format used it "network <ip-address>"
-
+- ping - A tool that tests connectivity on an IP network, it also measures the latency between 2 computers. Essentially showing the connectivity/delay between 2 computers. To use type "ping" followed by a IP address or hostname (EX. www.google.com) into command prompt.
 # Lab Questions
 ## How do you view the routes in a router's routing table?
 You use the command "show ip route"
