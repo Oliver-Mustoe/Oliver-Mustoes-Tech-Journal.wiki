@@ -12,3 +12,4 @@ You use the command "show ip route"
 # Sources
 https://www.netwrix.com/cisco_commands_cheat_sheet.html
 https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/ping#:~:text=ping%20is%20the%20primary%20TCP,IP%20address%20of%20the%20computer.
+https://www.computernetworkingnotes.com/ccna-study-guide/ip-route-command-explained-with-examples.html
