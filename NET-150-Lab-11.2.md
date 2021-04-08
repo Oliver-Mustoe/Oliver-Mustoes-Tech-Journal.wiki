@@ -1,6 +1,7 @@
 # Summary 
 In this lab we configured inter-vlan routing on a multi-layer switch
 # Commands
+- config terminal - logs you into config mode
 - switchport - Used to put an interface that is in Layer 3 mode into Layer 2 mode for Layer 2 configuration
 - interface - Enters interface config mode for a specified fast ethernet interface, syntax "interface <fastethernet/number>"
 - ping - A tool that tests connectivity on an IP network, it also measures the latency between 2 computers. Essentially showing the connectivity/delay between 2 computers. To use type "ping" followed by a IP address or hostname (EX. www.google.com) into command prompt.
