@@ -1,5 +1,5 @@
 # Summary
-In this lab we gained a better understanding og how to configure and troubleshoot RIP version 2 using packet tracer.
+In this lab we gained a better understanding of how to configure and troubleshoot RIP version 2 using packet tracer.
 # Commands
 - router rip - Enables RIP, places you in router config mode
 - version 2 - Must be in router config mode, specifies router to only send RIP version 2 packets
