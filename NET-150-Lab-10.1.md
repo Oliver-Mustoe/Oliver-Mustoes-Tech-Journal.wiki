@@ -13,7 +13,7 @@ The router should advertise networks that are directly connected to the router, 
 ## What command do you use to advertise a network?
 You use the "network" command.
 ## How do you view the PDU details of a packet in Simulation Mode?
-To view the PDU details: Find a/click on a RIPv2 packet> Click "Inbound PDU Details tab"
+To view the PDU details: Find a/click on a packet> Click "Inbound PDU Details" or "Outbound PDU Details" depending on the information you need.
 # Sources
 https://www.netwrix.com/cisco_commands_cheat_sheet.html
 https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/ping#:~:text=ping%20is%20the%20primary%20TCP,IP%20address%20of%20the%20computer.
