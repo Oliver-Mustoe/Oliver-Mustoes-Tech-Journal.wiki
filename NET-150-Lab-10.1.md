@@ -9,7 +9,7 @@ In this lab we gained a better understanding of how to configure and troubleshoo
 ## How do you enable RIPv2 on a router?
 Use the "router rip" command.
 ## What networks should a RIP-enabled router advertise?
-The router should advertise networks that are directly connected to the router, see them by entering "show ip route" in the CLI.
+The router should advertise networks that are directly connected to the router, see them by entering "show ip route" in the CLI and the directly connected networks will have a "C" next to them.
 ## What command do you use to advertise a network?
 You use the "network" command.
 ## How do you view the PDU details of a packet in Simulation Mode?
